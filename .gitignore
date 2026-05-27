@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+
+# Conda
+.env
+.venv
+env/
+robotics/
+
+# VSCode
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OpenCV outputs
+*.png
+*.jpg
+*.mp4
+
+# Large datasets
+data/
